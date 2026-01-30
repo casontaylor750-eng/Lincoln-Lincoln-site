@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lincoln & Lincoln Law Group</title>
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --gold: #c9a24d;
+      --silver: #cfd2d6;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Times New Roman', serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--black), #1a1a1a);
+      border-bottom: 2px solid var(--gold);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: var(--gold);
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: var(--white);
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 90px 40px;
+      text-align: center;
+      background: radial-gradient(circle at top, #1a1a1a, var(--black));
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      color: var(--silver);
+    }
+
+    section {
+      padding: 70px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h3 {
+      color: var(--gold);
+      font-size: 30px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 10px;
+    }
+
+    .about p {
+      font-size: 17px;
+      color: var(--silver);
+      margin-bottom: 20px;
+    }
+
+    .practice-areas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #141414;
+      border: 1px solid var(--gold);
+      padding: 25px;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card h4 {
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .card p { color: var(--silver); }
+
+    .contact {
+      background: #111;
+      border-top: 2px solid var(--gold);
+    }
+
+    form {
+      max-width: 600px;
+      margin-top: 30px;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background: #000;
+      border: 1px solid var(--silver);
+      color: var(--white);
+    }
+
+    form button {
+      background: var(--gold);
+      color: var(--black);
+      padding: 12px 25px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      color: var(--silver);
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 768px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { margin-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Lincoln & Lincoln Law Group</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#practice">Practice Areas</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Any Case. Any Court.</h2>
+  <p>Lincoln & Lincoln Law Group is a defense‑driven firm built on integrity, preparation, and relentless advocacy. We handle criminal defense at every level while providing trusted representation across civil and family matters.</p>
+</section>
+
+<section class="about" id="about">
+  <h3>About the Firm</h3>
+
+  <div style="display:flex; gap:40px; align-items:flex-start; flex-wrap:wrap; margin-top:30px;">
+    <div style="flex:1; min-width:260px; text-align:center;">
+      <img src="https://ibb.co/cSXbh4zD" alt="Andrew Lincoln – Attorney at Law" style="max-width:260px; width:100%; border:2px solid var(--gold); box-shadow:0 10px 30px rgba(0,0,0,.6);" />
+      <div style="margin-top:15px; font-size:20px; font-weight:700; color:var(--gold);">Andrew Lincoln</div>
+      <div style="font-size:14px; letter-spacing:2px; color:var(--silver); text-transform:uppercase;">Founding Attorney</div>
+    </div>
+
+    <div style="flex:2; min-width:280px;">
+      <p>Lincoln & Lincoln Law Group was founded by brothers Andrew Lincoln and his partner with a shared belief that every client deserves strong, principled representation—regardless of the charge, the case size, or the odds.</p>
+      <p>Raised with a deep respect for justice and accountability, Andrew built his practice on courtroom experience, preparation, and direct advocacy. Criminal defense remains the firm’s foundation, but Lincoln & Lincoln also represents clients in civil disputes, family matters, and personal injury claims.</p>
+      <p>As a boutique firm, Lincoln & Lincoln intentionally limits its caseload to ensure every client receives direct attorney involvement, honest communication, and aggressive representation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="practice">
+  <h3>Practice Areas</h3>
+  <div class="practice-areas">
+    <div class="card">
+      <h4>Criminal Defense</h4>
+      <p>Felonies, misdemeanors, trials, motions, appeals, and post‑conviction matters.</p>
+    </div>
+    <div class="card">
+      <h4>Family Law</h4>
+      <p>Custody, support, divorce, protective orders, and related proceedings.</p>
+    </div>
+    <div class="card">
+      <h4>Civil Litigation</h4>
+      <p>Contract disputes, civil liability, and general litigation services.</p>
+    </div>
+    <div class="card">
+      <h4>Personal Injury</h4>
+      <p>Representation for individuals injured due to negligence or misconduct.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h3>Contact Us</h3>
+  <p>Consultations are confidential. Contact Lincoln & Lincoln Law Group to discuss your case.</p>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Full Name" required />
+    <input type="text" id="discord" placeholder="Discord & FiveM Name" required />
+    <textarea id="message" rows="5" placeholder="Brief Description of Your Case" required></textarea>
+    <button type="submit">Submit Request</button>
+  </form>
+
+  <script>
+    const webhookURL = "https://discord.com/api/webhooks/1466734635789717556/lydT1O2a3OAwrfYRP96qRi7nh1mOsrETmzWkouf7hbUvEHcJ69o9ch8S0J3eKFoevo0X";
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const discord = document.getElementById("discord").value;
+      const message = document.getElementById("message").value;
+
+      fetch(webhookURL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          embeds: [{
+            title: "📨 New Client Intake – Lincoln & Lincoln Law Group",
+            color: 13467442,
+            fields: [
+              { name: "Client Name", value: name, inline: false },
+              { name: "Discord & FiveM Name", value: discord, inline: false }
+              { name: "Case Summary", value: message, inline: false }
+            ],
+            footer: { text: "Lincoln & Lincoln Law Group" },
+            timestamp: new Date()
+          }]
+        })
+      }).then(() => {
+        alert("Your request has been submitted successfully.");
+        document.getElementById("contactForm").reset();
+      }).catch(() => {
+        alert("There was an error submitting your request. Please try again.");
+      });
+    });
+  </script>
+</section>
+
+<footer>
+  <p>&copy; 2026 Lincoln & Lincoln Law Group. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
